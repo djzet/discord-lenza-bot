@@ -1,0 +1,7 @@
+.env
+config.json
+*.env
+token*
+
+__pycache__/
+*.pyc
